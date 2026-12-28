@@ -1,0 +1,11 @@
+{
+  "domain": "hp_printer",
+  "name": "HP Printer",
+  "codeowners": ["@JOHLC"],
+  "config_flow": true,
+  "documentation": "https://github.com/JOHLC/HP-Printer-HA",
+  "iot_class": "local_polling",
+  "loggers": ["pysnmp"],
+  "requirements": ["pysnmp==7.1.21"],
+  "version": "0.1.3"
+}
